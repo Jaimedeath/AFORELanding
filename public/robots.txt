@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Ayuda a los buscadores a encontrarte
+Sitemap: https://tu-sitio.com/sitemap.xml
